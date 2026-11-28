@@ -1,5 +1,5 @@
 # Overview
-This repository contains the [slides](./Python_Mock_Objects_Workshop.pdf) and the [exercises](./exercises) of the workshop _Let's test with Python mock objects, shall we?_ held at [PyCon Wroclaw 2026](https://www.pyconwroclaw.com/). The slides are available both in PDF and LibreOffice format.
+This repository contains the [slides](./Python_Mock_Objects_Workshop.pdf) and the [exercises](./exercises) of the workshop _Let's test with Python mock objects, shall we?_ held at [PyCon Wroclaw 2026](https://www.pyconwroclaw.com/). The slides are available both in PDF and LibreOffice format. Further information can be found on [LinkedIn](https://lnkd.in/p/eraTXruG).
 
 # Abstract
 Dependency management is one of the most challenging tasks in software engineering. While there exist tools that can effectively support the development process, testing software that depends upon third-party packages is generally problematic. Such packages, in fact, are often used to access external resources, e.g., databases and cloud-based repositories, which are frequently not available to the developer.
